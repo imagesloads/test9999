@@ -38,7 +38,7 @@ jobs:
           };
 
           export default function () {
-            http.get('https://azrogo.net/gdpr');
+            http.get('https://azrogo.com/');
           }
           EOF
 
